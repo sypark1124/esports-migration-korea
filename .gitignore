@@ -1,0 +1,13 @@
+# 키·자격증명은 절대 커밋하지 않는다
+*.key
+*api*.json
+.env
+__pycache__/
+*.pyc
+
+# 수확 데이터는 별도 배포(Zenodo)로 낸다
+_research_data/
+raw/
+cache/
+*.csv
+*.jsonl
